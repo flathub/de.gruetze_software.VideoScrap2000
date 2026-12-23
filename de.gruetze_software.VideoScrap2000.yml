@@ -37,14 +37,14 @@ modules:
       - bash VideoScrap2000/linux-integration/install.sh
     sources:
       - type: archive
-        url: https://github.com/gruetze-software/VideoScrap2000/releases/download/v1.5.8/VideoScrap2000-1.5.8-linux-x64.tar.gz
-        sha256: 598bde80bc1d44047be75183eea81112e1cfc2742ae9c32cc7009ac66fd78e05
+        url: https://github.com/gruetze-software/VideoScrap2000/releases/download/v1.5.9/VideoScrap2000-1.5.9-linux-x64.tar.gz
+        sha256: f27bcd9850aa221189448df625b93f2def4c0118fe6f817830b77a48713cb2a8
         strip-components: 0
         only-arches:
           - x86_64
       - type: archive
-        url: https://github.com/gruetze-software/VideoScrap2000/releases/download/v1.5.8/VideoScrap2000-1.5.8-linux-arm64.tar.gz
-        sha256: b66821f18c527bfcbc5ba0ad3c3407906b00b391c502527520e746ca2fb3b8de
+        url: https://github.com/gruetze-software/VideoScrap2000/releases/download/v1.5.9/VideoScrap2000-1.5.9-linux-arm64.tar.gz
+        sha256: 3413df5bd3f4ad41526301ce3e0c0ac33eab455af9bc0c128a548d4a4034be9c
         strip-components: 0
         only-arches:
           - aarch64
